@@ -1,16 +1,9 @@
 # flutter_app_fancy_clock
 
-A new Flutter project.
+Flutter clock application implementing BLoC-based clean architecture, stream-driven API polling, prime number detection, and predictable UI state.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+<img width="750" height="1334" alt="Simulator Screenshot - iPhone SE(3rd generation) - 2026-01-20 at 11 14 42" src="https://github.com/user-attachments/assets/8ac5a970-523f-48cd-988e-eef23097e171" />
+<img width="750" height="1334" alt="Simulator Screenshot - iPhone SE(3rd generation) - 2026-01-20 at 11 15 01" src="https://github.com/user-attachments/assets/2d04613f-b0db-4db2-b920-b369a379297d" />
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
